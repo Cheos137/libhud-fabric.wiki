@@ -87,7 +87,7 @@ The `RenderComponentEvent`, extending `RenderEvent`, provides all rendering-spec
 
 ### RegisterComponentsEvent
 
-The `RegisterComponentsEvent` provides methods to easily register hud components to libhud, see [hud components](https://github.com/Cheos137/libhud-fabric/wiki/developing-with-libhud#hud-components).
+The `RegisterComponentsEvent` provides methods to easily register hud components to libhud.
 
 ## Hud components
 
